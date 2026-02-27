@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>باقات تصميم بورتفوليو احترافي</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+--primary:#00f5a0;
+--bg-dark:#0b1117;
+--card-bg:#111a22;
+--border:#1c2a35;
+--text-muted:#9aa4af;
+}
+
+body{
+font-family:'Cairo',sans-serif;
+background:radial-gradient(circle at top,#0f1a22,#05080c 70%);
+color:#fff;
+}
+
+.hero{
+padding:100px 0 80px;
+text-align:center;
+}
+
+.hero h1{
+font-size:3rem;
+font-weight:800;
+}
+
+.hero span{
+color:var(--primary);
+text-shadow:0 0 15px var(--primary);
+}
+
+.btn-main{
+background:var(--primary);
+color:#000;
+font-weight:700;
+border-radius:50px;
+padding:12px 30px;
+transition:.3s;
+}
+
+.btn-main:hover{
+background:#00c781;
+transform:translateY(-3px);
+}
+
+.section-title{
+text-align:center;
+margin-bottom:60px;
+font-weight:700;
+}
+
+.card{
+background:var(--card-bg);
+border:1px solid var(--border);
+border-radius:20px;
+padding:30px;
+transition:.4s;
+height:100%;
+position:relative;
+overflow:hidden;
+}
+
+.card:hover{
+border-color:var(--primary);
+box-shadow:0 0 25px rgba(0,245,160,.3);
+transform:translateY(-8px);
+}
+
+.card.popular{
+border:2px solid var(--primary);
+box-shadow:0 0 30px rgba(0,245,160,.4);
+}
+
+.price{
+font-size:2rem;
+font-weight:800;
+color:var(--primary);
+margin:15px 0;
+}
+
+.card ul{
+list-style:none;
+padding:0;
+margin:0;
+}
+
+.card ul li{
+padding:8px 0;
+color:var(--text-muted);
+}
+
+.badge-popular{
+position:absolute;
+top:15px;
+left:15px;
+background:var(--primary);
+color:#000;
+padding:5px 15px;
+border-radius:20px;
+font-size:.8rem;
+font-weight:bold;
+}
+
+footer{
+margin-top:80px;
+padding:40px 0;
+background:#04070a;
+text-align:center;
+}
+
+.social a{
+margin:0 10px;
+color:#fff;
+text-decoration:none;
+}
+
+.whatsapp-btn{
+position:fixed;
+bottom:20px;
+left:20px;
+background:#25d366;
+color:#fff;
+padding:14px 20px;
+border-radius:50px;
+font-weight:bold;
+text-decoration:none;
+box-shadow:0 0 15px rgba(37,211,102,.6);
+}
+
+@media(max-width:768px){
+.hero h1{
+font-size:2rem;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+<div class="container">
+<h1>خلي <span>البورتفوليو</span> بتاعك يجيب عملاء مش لايكات</h1>
+<p class="mt-4 text-muted">
+اختار الباقة المناسبة ليك وابدأ تعرض شغلك باحترافية حقيقية
+</p>
+<a href="#pricing" class="btn btn-main mt-4">شوف الباقات</a>
+</div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing" class="container pb-5">
+<h2 class="section-title">💼 الباقات المتاحة</h2>
+
+<div class="row g-4">
+
+<!-- Package 1 -->
+<div class="col-lg-4">
+<div class="card">
+<h4>باقة البداية</h4>
+<div class="price">5000 جنيه</div>
+<ul>
+<li>✔ صفحة واحدة React</li>
+<li>✔ تصميم احترافي Responsive</li>
+<li>✔ بيانات ثابتة داخل الموقع</li>
+<li>✔ سرعة تحميل عالية</li>
+<li>✔ دومين مجاني (Vercel / Netlify)</li>
+<li>✖ بدون لوحة تحكم</li>
+<li>✖ بدون Backend</li>
+</ul>
+<a href="https://wa.me/201006082709" class="btn btn-main w-100 mt-4">اطلب الآن</a>
+</div>
+</div>
+
+<!-- Package 2 -->
+<div class="col-lg-4">
+<div class="card popular">
+<div class="badge-popular">الأكثر طلباً</div>
+<h4>باقة المحترفين</h4>
+<div class="price">10000 جنيه</div>
+<ul>
+<li>✔ صفحتين (رئيسية + تفاصيل مشروع)</li>
+<li>✔ Backend Laravel API</li>
+<li>✔ استضافة Backend مدفوعة (5$ شهرياً)</li>
+<li>✔ فورم تواصل مربوط بالإيميل</li>
+<li>✔ أول 200 رسالة مجانية</li>
+<li>✔ دومين مجاني أو مدفوع</li>
+<li>✔ قابل للتطوير مستقبلاً</li>
+</ul>
+<a href="https://wa.me/201006082709" class="btn btn-main w-100 mt-4">اطلب الآن</a>
+</div>
+</div>
+
+<!-- Package 3 -->
+<div class="col-lg-4">
+<div class="card">
+<h4>باقة الشركات (الأقوى)</h4>
+<div class="price">20000 جنيه</div>
+<ul>
+<li>✔ موقع كامل متعدد الصفحات</li>
+<li>✔ صفحات مشاريع منفصلة</li>
+<li>✔ CMS Dashboard Laravel</li>
+<li>✔ تحكم كامل في المحتوى</li>
+<li>✔ إضافة وتعديل المشاريع بسهولة</li>
+<li>✔ إدارة الرسائل من لوحة التحكم</li>
+<li>✔ سيرفر من 5$ إلى 10$ شهرياً</li>
+<li>✔ دومين مجاني أو مدفوع</li>
+<li>✔ جاهز للتوسع مستقبلاً</li>
+</ul>
+<a href="https://wa.me/201006082709" class="btn btn-main w-100 mt-4">اطلب الآن</a>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- PORTFOLIO -->
+<section class="text-center py-5">
+<h3>شوف شغلي الحقيقي</h3>
+<a href="https://my-portfolio-new-b84u.vercel.app/" target="_blank" class="btn btn-main mt-3">
+زيارة موقعي
+</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<h5>تواصل معايا</h5>
+<p>📞 01006082709</p>
+<p>📧 alaydi.dev@gmail.com</p>
+
+<div class="social mt-3">
+<a href="https://wa.me/201006082709">WhatsApp</a>
+<a href="https://www.tiktok.com/@alaydi.dev?_r=1&_t=ZS-94HbvPvP4Iz" target="_blank">TikTok</a>
+<a href="https://web.facebook.com/ahmed.elayde.11353/?locale=ar_AR" target="_blank">Facebook</a>
+</div>
+
+<p class="mt-4 text-muted">© 2026 جميع الحقوق محفوظة</p>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a href="https://wa.me/201006082709" class="whatsapp-btn">
+💬 تواصل واتساب
+</a>
+
+</body>
+</html>
